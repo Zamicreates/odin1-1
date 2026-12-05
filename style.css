@@ -51,7 +51,6 @@
 .table1{
     display:grid;
     grid-template-rows: 1fr 1fr 1fr;
-    
 }
 .table2{
     display:grid;
