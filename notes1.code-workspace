@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Downloads/pcc_3e-main 2"
+		},
+		{
+			"path": "../odin1"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "notes1"
+	}
+}
